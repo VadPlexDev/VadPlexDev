@@ -10,7 +10,7 @@
 
 <div align="center">
  
- I don't do much on github. If anything, you will find it on [My Codeberg Page](https://codeberg.org/PlexiglasOG)
+ I don't do much on github. If anything, you will find it on [My Codeberg Page](https://codeberg.org/VadPlexDev)
 
  </div>
  
